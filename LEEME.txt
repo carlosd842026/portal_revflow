@@ -1,0 +1,18 @@
+INSTRUCCIONES
+
+1. Copia esta carpeta completa en:
+   C:\xampp\htdocs\portal_revflow\
+
+2. Asegúrate de que tu logo se llame exactamente:
+   logo rev.jpg
+
+3. El logo debe estar junto al archivo index.php:
+   C:\xampp\htdocs\portal_revflow\logo rev.jpg
+
+4. Abre XAMPP e inicia Apache.
+
+5. Entra en el navegador a:
+   http://localhost/portal_revflow/
+
+NOTA:
+El texto "GRUPO REV" de la parte superior ya fue eliminado.
